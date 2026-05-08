@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data (Don't push large datasets to Git)
+data/raw/
+data/processed/
+!data/.gitkeep
+
+# IDEs
+.vscode/
+.idea/
+
+# Reports
+reports/figures/*.png
+
+# Docker
+docker/postgres_data/
